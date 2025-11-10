@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard - SEC ODDS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/global.js"></script>
+  <script defer src="js/dashboard.js"></script>
+</head>
+<body class="secondary">
+
+  <header class="header">
+    <div class="logo">SEC ODDS</div>
+    <div class="header-right">
+     
+      <button class="dashboard-btn" onclick="location.href='myaccount.html'">My Account</button>
+       <button id="notifBtn" class="header-btn" style="padding:8px 10px;font-size:0.95rem">Notifications <span id="notifCount" style="background:#af1b1b;color:#000;padding:2px 6px;border-radius:8px;margin-left:8px;font-weight:800">0</span></button>
+      <button id="smallLogout" class="header-btn" style="padding:8px 10px;font-size:0.95rem">Logout</button>
+      <button class="menu-toggle" onclick="openMenu()">☰</button>
+    </div>
+  </header>
+
+  <div class="side-menu" id="sideMenu">
+    <button class="close-menu" onclick="closeMenu()">✕</button>
+    <ul>
+      <li><a href="myaccount.html">My Account</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="deposit.html">Deposit</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="past_posts.html">Past Posts</a></li>
+      <li><button onclick="toggleTheme()">🌓 Change Theme</button></li>
+    </ul>
+  </div>
+
+  <main class="page-wrapper" style="padding-top:100px">
+    <!-- Free Odds -->
+    <div class="section-card">
+      <h1>Free Odds</h1>
+      <p>Free tips posted by admin.</p>
+      <div id="freeOddsList"></div>
+      <div style="margin-top:12px">
+        <button class="big-btn" id="viewFreePhoto">View Latest Free Photo</button>
+      </div>
+    </div>
+
+    <!-- Premium Odds -->
+    <div class="section-card">
+      <h1>Premium Odds</h1>
+      <p id="premiumShort">Unlock premium odds by purchasing a package.</p>
+      <p id="premiumStatus" style="font-weight:700"></p>
+
+      <div style="margin-top:12px">
+        <button id="getPremium" class="big-btn" onclick="location.href='packages.html'">Get Premium Odds</button>
+        <button id="viewPackagePhoto" class="big-btn" style="display:none;margin-left:8px">View Your Package Photo</button>
+      </div>
+    </div>
+
+    <!-- Past posts -->
+    <div class="section-card">
+      <h1>Previous Posts</h1>
+      <p>Browse all previously posted photos (free & premium) in the gallery.</p>
+      <div style="margin-top:12px">
+        <button class="big-btn" onclick="location.href='past_posts.html'">View Past Posts</button>
+      </div>
+    </div>
+
+    <!-- back small -->
+    <button class="backBtn" style="width:90px;padding:8px 10px;font-size:0.95rem;position:fixed;bottom:90px;left:10px" onclick="location.href='index.html'">Back</button>
+  </main>
+
+  <!-- Photo Modal -->
+  <div class="photo-modal-overlay" id="photoModal" style="display:none;">
+    <div class="photo-modal-content">
+      <button class="close-photo" id="closePhoto">×</button>
+      <img id="modalImage" src="" alt="Post">
+      <p id="modalDate" style="text-align:center;color:var(--text);margin-top:8px"></p>
+    </div>
+  </div>
+
+  <footer>© 2025 SEC ODDS</footer>
+</body>
+</html>

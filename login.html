@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login - SEC ODDS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/global.js"></script>
+  <script defer src="js/login.js"></script>
+</head>
+<body class="secondary">
+
+  <header class="header">
+    <div class="logo">SEC ODDS</div>
+    <div class="header-right">
+      <button class="menu-toggle" onclick="openMenu()">☰</button>
+    </div>
+  </header>
+
+  <div class="side-menu" id="sideMenu">
+    <button class="close-menu" onclick="closeMenu()">✕</button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="register.html">Register</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><button onclick="toggleTheme()">🌓 Change Theme</button></li>
+    </ul>
+  </div>
+
+  <main class="page-wrapper" style="padding-top:100px">
+    <div class="auth-card">
+      <h1>Welcome back</h1>
+      <p style="opacity:0.9">Sign in to access your dashboard.</p>
+
+      <form id="loginForm" autocomplete="off">
+        <input type="text" id="loginIdentifier" placeholder="Email or Phone" required>
+        <input type="password" id="loginPassword" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+
+      <p style="margin-top:12px;text-align:left;font-weight:600;">
+        Don't have an account? <a href="register.html" style="color:var(--green);text-decoration:underline;">Register</a>
+      </p>
+
+      <button class="backBtn" style="width:90px;padding:8px 10px;font-size:0.95rem;margin-top:12px" onclick="location.href='index.html'">Back</button>
+    </div>
+  </main>
+
+  <footer>© 2025 SEC ODDS</footer>
+</body>
+</html>

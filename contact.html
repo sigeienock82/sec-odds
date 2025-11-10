@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Contact Us — SEC ODDS</title>
+<link rel="stylesheet" href="css/style.css"/>
+<script defer src="js/theme.js"></script>
+<script defer src="js/contact.js"></script>
+</head>
+<body class="secondary">
+
+<header class="header">
+  <div class="logo">SEC ODDS</div>
+  <div class="header-right">
+    <button class="menu-toggle" id="openMenu">☰</button>
+  </div>
+</header>
+
+<div class="side-menu" id="sideMenu">
+  <button class="close-menu" id="closeMenu">✕</button>
+  <ul>
+    <li><a href="dashboard.html">Dashboard</a></li>
+    <li><a href="myaccount.html">My Account</a></li>
+    <li><a href="packages.html">Packages</a></li>
+    <li><button id="themeToggleMenu">🌓 Change Theme</button></li>
+  </ul>
+</div>
+
+<main class="page-wrapper" style="padding-top:110px">
+  <div class="section-card">
+    <h1>Contact Us</h1>
+    <p>Send a message to the admin. Admin will see it under Notifications.</p>
+
+    <div class="post-card">
+      <label>Your Name</label>
+      <input id="msgName" placeholder="Enter your name" required>
+
+      <label>Your Email or Phone</label>
+      <input id="msgContact" placeholder="Email or phone" required>
+
+      <label>Message</label>
+      <textarea id="msgBody" rows="5" placeholder="Write your message" required></textarea>
+
+      <button class="big-btn" id="sendMsg">Send Message</button>
+    </div>
+
+    <button class="backBtn" onclick="location.href='dashboard.html'">Back</button>
+  </div>
+</main>
+
+<footer>© 2025 SEC ODDS</footer>
+</body>
+</html>

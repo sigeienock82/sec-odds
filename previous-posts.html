@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Previous Posts — SEC ODDS</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script defer src="js/index.js"></script>
+  <script defer src="js/posts.js"></script>
+  <script defer src="js/viewer.js"></script>
+</head>
+<body class="secondary">
+
+  <header class="header">
+    <div class="logo">PREVIOUS POSTS</div>
+    <div class="header-right"><button class="menu-toggle" onclick="openMenu()">☰</button></div>
+  </header>
+
+  <nav id="sideMenu" class="side-menu" aria-hidden="true">
+    <button class="close-menu" onclick="closeMenu()">✕</button>
+    <ul><li><a href="dashboard.html">Dashboard</a></li></ul>
+  </nav>
+
+  <main class="page-container">
+    <section class="section-card">
+      <h1>All Posts</h1>
+      <div id="postGallery">Loading posts...</div>
+    </section>
+    <div style="text-align:center;margin-top:16px">
+      <button class="big-btn" onclick="location.href='dashboard.html'">Back to Dashboard</button>
+    </div>
+  </main>
+
+  <!-- viewer modal -->
+  <div id="photoViewer" class="photo-viewer" style="display:none" aria-hidden="true">
+    <div style="position:relative;max-width:1200px;width:100%;display:flex;flex-direction:column;align-items:center">
+      <button class="viewer-close" onclick="closeViewer()" style="position:absolute;top:8px;right:8px;padding:8px;border-radius:10px;border:none;background:transparent;color:#fff;font-size:22px">✕</button>
+      <img id="viewerImageGallery" class="viewer-img" src="" alt="Post image" style="max-width:100%;max-height:80vh;object-fit:contain;border-radius:12px" />
+      <div style="display:flex;gap:10px;margin-top:8px">
+        <button onclick="viewerZoomIn()">Zoom +</button>
+        <button onclick="viewerZoomOut()">Zoom -</button>
+        <button onclick="downloadViewerImage()">Download</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 SEC ODDS</footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Admin — Users</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script defer src="js/admin_users.js"></script>
+</head>
+<body class="secondary">
+
+<header class="header">
+  <div class="logo">Admin — Users</div>
+  <div class="header-right">
+    <button id="adminLogout" class="header-btn" style="padding:8px 10px;font-size:0.95rem">Logout</button>
+  </div>
+</header>
+
+<main class="page-wrapper" style="padding-top:100px;">
+  <div class="section-card">
+    <h1>Registered Users</h1>
+    <div id="usersTableContainer">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Password</th>
+            <th>Balance</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="usersTable"></tbody>
+      </table>
+    </div>
+    <button class="backBtn" onclick="location.href='admin.html'" style="margin-top:12px;">Back to Dashboard</button>
+  </div>
+</main>
+
+<footer>© 2025 SEC ODDS — Admin Panel</footer>
+
+</body>
+</html>

@@ -1,0 +1,425 @@
+/* --------------------------------------------------
+   GLOBAL RESET & FONTS
+--------------------------------------------------*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+
+* {margin:0;padding:0;box-sizing:border-box}
+html, body {font-family: Inter, system-ui; width:100%; min-height:100%; overflow-x:hidden}
+html {font-size:18px}
+a {text-decoration:none; color:inherit}
+
+/* --------------------------------------------------
+   COLOR VARIABLES
+--------------------------------------------------*/
+:root {
+  --green:#2ecc71;
+  --green-dark:#27ae60;
+  --brown:#6b4f35;
+  --brown-dark:#5a3e2b;
+  --text:#ffffff;
+  --black-card:#000;
+  --glass:rgba(255,255,255,0.07);
+}
+
+/* Light Theme */
+.light-theme {
+  --brown:#d5c2a0;
+  --brown-dark:#bda781;
+  --text:#111;
+  --black-card:#fff;
+  --glass:rgba(255,255,255,0.15);
+}
+
+/* --------------------------------------------------
+   PAGE BACKGROUNDS
+--------------------------------------------------*/
+
+/* Home */
+body.home {
+  background:linear-gradient(135deg, var(--green), var(--green-dark));
+  color:var(--text);
+}
+
+/* Other pages */
+body.secondary {
+  background:linear-gradient(135deg, var(--brown), var(--brown-dark));
+  color:var(--text);
+  min-height:100vh;
+}
+
+/* --------------------------------------------------
+   HEADER
+--------------------------------------------------*/
+.header {
+  position:fixed; top:0; left:0; right:0;
+  height:70px; padding:0 22px;
+  display:flex; align-items:center; justify-content:space-between;
+  backdrop-filter:blur(8px);
+  background:rgba(0,0,0,0.2);
+  z-index:1000;
+}
+
+.logo {
+  font-size:1.5rem;
+  font-weight:900;
+  color:var(--text);
+  text-shadow:0 0 6px rgba(255,255,255,0.4);
+}
+
+.header-right {
+  display:flex; align-items:center; gap:12px;
+}
+
+/* Header buttons */
+.header-btn {
+  padding:12px 20px;
+  background:var(--green);
+  border:none; border-radius:14px;
+  color:var(--text); font-weight:900;
+  font-size:1.2rem;
+  cursor:pointer;
+  transition: 0.2s;
+}
+.header-btn:hover {background:var(--green-dark); transform:translateY(-2px);}
+
+/* Dashboard / My Account */
+.dashboard-btn {
+  padding:12px 20px;
+  background:var(--green);
+  color:var(--text);
+  border-radius:12px;
+  font-weight:900;
+  cursor:pointer;
+  transition: 0.2s;
+  margin-left:10px;
+}
+.dashboard-btn:hover {background:var(--green-dark); transform:translateY(-2px);}
+
+/* Menu toggle */
+.menu-toggle {
+  padding:10px 16px;
+  border-radius:10px;
+  border:1px solid gold;
+  background:rgba(255,255,255,0.2);
+  color:var(--text);
+  font-size:1.2rem;
+  cursor:pointer;
+}
+
+/* --------------------------------------------------
+   SIDE MENU
+--------------------------------------------------*/
+.side-menu {
+  position:fixed; left:-300px; top:0;
+  width:300px; height:100%;
+  background:var(--black-card);
+  padding-top:80px;
+  transition:left .25s ease;
+  z-index:999;
+}
+.side-menu.open {left:0}
+
+.side-menu ul {list-style:none; padding-left:30px}
+.side-menu li {margin:22px 0; font-size:1.3rem; font-weight:800}
+.side-menu a {color:var(--text)}
+
+.close-menu {
+  position:absolute; top:15px; right:15px;
+  color:var(--text); font-size:26px;
+  background:none; border:none;
+  cursor:pointer;
+}
+
+/* --------------------------------------------------
+   PAGE CENTERING & ANIMATIONS
+--------------------------------------------------*/
+.page-wrapper {
+  display:flex; flex-direction:column; justify-content:center; align-items:center;
+  min-height:100vh; padding:20px;
+  animation: fadeSlideIn 0.5s ease forwards;
+}
+
+@keyframes fadeSlideIn {
+  from {opacity:0; transform:translateY(20px);}
+  to {opacity:1; transform:translateY(0);}
+}
+
+/* --------------------------------------------------
+   HOME PAGE
+--------------------------------------------------*/
+.center-wrap {
+  min-height:100vh;
+  display:flex; align-items:center; justify-content:center;
+  padding:40px;
+}
+
+.home-card {
+  background:var(--black-card);
+  max-width:800px; width:100%;
+  padding:55px;
+  border-radius:24px;
+  text-align:center;
+  color:var(--text);
+  box-shadow:0 25px 80px rgba(0,0,0,0.7);
+  transform:translateY(10px);
+  animation:pop 0.5s ease-out;
+}
+
+@keyframes pop {
+  from{opacity:0; transform:translateY(40px)}
+  to{opacity:1; transform:translateY(10px)}
+}
+
+.home-card h1 {
+  font-size:clamp(2.6rem,6vw,4.6rem);
+  font-weight:900;
+  margin-bottom:12px;
+}
+
+.home-card p {
+  font-size:clamp(1.1rem,2.5vw,1.5rem);
+  line-height:1.8;
+  opacity:.95;
+}
+
+.big-btn {
+  margin-top:22px;
+  width:100%; max-width:480px;
+  padding:20px;
+  font-size:1.35rem;
+  background:var(--green);
+  color:var(--text);
+  border-radius:16px;
+  font-weight:900;
+  cursor:pointer;
+  border:none;
+  transition:0.2s;
+}
+.big-btn:hover {
+  background:var(--green-dark);
+  transform:translateY(-4px);
+}
+
+/* --------------------------------------------------
+   AUTH PAGES
+--------------------------------------------------*/
+.auth-wrapper {
+  min-height:100vh;
+  padding-top:90px;
+  display:flex; align-items:center; justify-content:center;
+  padding:30px;
+}
+
+.auth-card {
+  background:var(--black-card);
+  width:100%; max-width:700px;
+  padding:45px;
+  border-radius:22px;
+  color:var(--text);
+  box-shadow:0 20px 70px rgba(0,0,0,0.7);
+  animation:fadeIn .5s ease;
+  text-align:left;
+}
+
+@keyframes fadeIn {from{opacity:0} to{opacity:1}}
+
+.auth-card h1 {font-size:2.4rem; font-weight:900; margin-bottom:15px}
+
+.auth-card input,
+.auth-card select,
+.auth-card textarea {
+  width:100%;
+  padding:16px;
+  background:#111;
+  border-radius:14px;
+  margin-top:14px;
+  border:1px solid #333;
+  color:var(--text);
+  font-size:1.15rem;
+  text-align:left;
+}
+
+.auth-card button {
+  margin-top:18px;
+  width:100%;
+  padding:16px;
+  border-radius:14px;
+  border:none;
+  font-size:1.25rem;
+  background:var(--green);
+  color:var(--text);
+  font-weight:900;
+}
+.auth-card button:hover {background:var(--green-dark)}
+
+.backBtn {
+  background:var(--brown);
+  color:var(--text);
+  margin-top:14px;
+  padding:14px;
+  width:100%;
+  text-align:left;
+  border-radius:14px;
+  font-weight:900;
+}
+.backBtn:hover {background:var(--brown-dark)}
+
+/* --------------------------------------------------
+   UPLOAD PHOTO / DEPOSIT
+--------------------------------------------------*/
+.upload-photo-wrapper,
+.deposit-wrapper {
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  min-height:80vh;
+  max-width:500px;
+  margin:0 auto;
+  padding:20px;
+  background:var(--black-card);
+  border-radius:20px;
+  box-shadow:0 20px 70px rgba(0,0,0,0.5);
+  animation:fadeSlideIn 0.5s ease forwards;
+}
+
+.upload-photo-wrapper input[type="file"],
+.deposit-wrapper input {
+  margin-top:15px;
+  padding:14px;
+  border-radius:12px;
+  border:1px solid #333;
+  background:var(--black-card);
+  color:var(--text);
+  width:100%;
+}
+
+.upload-photo-wrapper button,
+.deposit-wrapper button {
+  margin-top:15px;
+  padding:16px 20px;
+  border-radius:14px;
+  border:none;
+  background:var(--green);
+  color:var(--text);
+  font-weight:900;
+  cursor:pointer;
+  transition:0.2s;
+}
+.upload-photo-wrapper button:hover,
+.deposit-wrapper button:hover {
+  background:var(--green-dark);
+  transform:translateY(-2px);
+}
+
+/* Deposit vertical alignment */
+.deposit-form {
+  display:flex;
+  flex-direction:column;
+  gap:16px;
+  width:100%;
+}
+
+/* --------------------------------------------------
+   POSTS & SECTION CARDS
+--------------------------------------------------*/
+.post-card,
+.section-card {
+  background:var(--glass);
+  width:100%; max-width:900px;
+  padding:35px;
+  border-radius:20px;
+  margin:50px auto;
+  color:var(--text);
+  animation:fadeSlideIn 0.5s ease forwards;
+}
+
+.post-card img,
+.photo-modal-content img {
+  width:100%;
+  border-radius:14px;
+  margin-top:10px;
+  box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+/* --------------------------------------------------
+   PHOTO VIEWER MODAL
+--------------------------------------------------*/
+.photo-modal-overlay {
+  position:fixed; inset:0;
+  background:rgba(0,0,0,0.85);
+  display:flex; justify-content:center; align-items:center;
+  z-index:5000;
+}
+
+.photo-modal-content {
+  position:relative;
+  max-width:95%; max-height:90%;
+}
+
+.photo-modal-content img {
+  width:100%; height:auto;
+  border-radius:12px;
+  transition:transform .2s ease;
+}
+
+.close-photo {
+  position:absolute; top:-10px; left:-10px;
+  background:#fff; color:#000;
+  width:32px; height:32px;
+  font-size:24px; font-weight:900;
+  border-radius:50%;
+  text-align:center; line-height:32px;
+  cursor:pointer;
+}
+
+/* --------------------------------------------------
+   FOOTER
+--------------------------------------------------*/
+footer {
+  position:fixed; bottom:0; left:0; width:100%;
+  padding:16px;
+  text-align:center;
+  background:rgba(0,0,0,0.25);
+  backdrop-filter:blur(5px);
+  color:var(--text);
+  z-index:1000;
+}
+
+/* --------------------------------------------------
+   RESPONSIVE TUNING
+--------------------------------------------------*/
+@media(max-width:520px) {
+  html{font-size:20px}
+
+  .home-card,
+  .auth-card,
+  .section-card,
+  .upload-photo-wrapper,
+  .deposit-wrapper {
+    padding:30px;
+    max-width:95%;
+  }
+
+  .header {
+    height:64px;
+    padding:0 14px;
+  }
+
+  .header-btn,
+  .dashboard-btn {
+    padding:10px 12px;
+    font-size:1rem;
+  }
+
+  .menu-toggle {
+    padding:8px 12px;
+  }
+}
+
+
+
+/* Fade-in animation for all pages */
+.fade-in {
+  animation:fadeIn 0.5s ease forwards;
+}

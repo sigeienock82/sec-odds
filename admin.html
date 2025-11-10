@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Admin Dashboard — Sec Odds</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="secondary fade-in">
+
+<!-- Header -->
+<header class="header">
+  <div class="logo">SEC ODDS — Admin</div>
+  <div class="header-right">
+    <button id="adminLogout" class="header-btn">Logout</button>
+  </div>
+</header>
+
+<main class="page-wrapper" style="padding-top:100px">
+
+  <!-- Change Password -->
+  <section class="section-card">
+    <h2>Change Admin Password</h2>
+    <div style="display:flex; flex-direction:column; gap:8px;">
+      <input type="password" id="curPass" placeholder="Current Password">
+      <input type="password" id="newPass" placeholder="New Password">
+      <input type="password" id="confirmPass" placeholder="Confirm New Password">
+      <button class="big-btn" id="changeBtn">Change Password</button>
+    </div>
+  </section>
+
+  <!-- Post New Game -->
+  <section class="section-card">
+    <h2>Post New Game / Odd</h2>
+    <form id="postOddsForm" enctype="multipart/form-data" class="auth-card">
+      <input id="gameName" type="text" placeholder="Game / Match (e.g. Team A vs Team B)" required />
+      <input id="gameOdds" type="text" placeholder="Odds (e.g. 2.5)" required />
+      <label style="font-weight:700;margin-top:6px">Type</label>
+      <select id="oddType" required>
+        <option value="premium">Premium</option>
+        <option value="free">Free</option>
+      </select>
+
+      <label style="font-weight:700;margin-top:6px">Images (you may select multiple)</label>
+      <input id="gameImages" type="file" accept="image/*" multiple />
+      <div id="imagesPreview" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px"></div>
+
+      <button type="submit" class="big-btn">Post Game</button>
+    </form>
+  </section>
+
+  <!-- Site Background -->
+  <section class="section-card">
+    <h2>Site Background</h2>
+    <p style="opacity:.9;">Upload a background image or remove current background.</p>
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap;">
+      <input id="siteBackgroundInput" type="file" accept="image/*" />
+      <button id="removeBackgroundBtn" class="backBtn" style="width:auto;padding:10px 16px;">Remove Background</button>
+    </div>
+    <div id="bgPreview" style="margin-top:12px"></div>
+  </section>
+
+  <!-- Posted Games -->
+  <section class="section-card">
+    <h2>Posted Games</h2>
+    <div id="postedGamesList" class="post-card"></div>
+  </section>
+
+  <!-- Registered Users -->
+  <section class="section-card">
+    <h2>Registered Users</h2>
+    <div style="overflow-x:auto">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th><th>Email</th><th>Phone</th><th>Password</th><th>Balance</th>
+          </tr>
+        </thead>
+        <tbody id="usersTable"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Purchases -->
+  <section class="section-card">
+    <h2>Purchases</h2>
+    <div style="overflow-x:auto">
+      <table>
+        <thead>
+          <tr><th>User Email/Phone</th><th>Package</th><th>Amount</th><th>Expiry</th></tr>
+        </thead>
+        <tbody id="purchasesTable"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Pending Payments -->
+  <section class="section-card">
+    <h2>Pending Payments</h2>
+    <div id="pendingPaymentsList"></div>
+  </section>
+
+</main>
+
+<!-- Back Button -->
+<button class="backBtn" style="position:fixed;bottom:30px;left:20px;" onclick="location.href='index.html'">Back</button>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SEC ODDS - Register</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/global.js"></script>
+  <script defer src="js/register.js"></script>
+</head>
+<body class="secondary">
+
+  <header class="header">
+    <div class="logo">SEC ODDS</div>
+    <div class="header-right">
+      <button class="menu-toggle" onclick="openMenu()">☰</button>
+    </div>
+  </header>
+
+  <div class="side-menu" id="sideMenu">
+    <button class="close-menu" onclick="closeMenu()">✕</button>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><button onclick="toggleTheme()">🌓 Change Theme</button></li>
+    </ul>
+  </div>
+
+  <main class="page-wrapper" style="padding-top:100px">
+    <div class="auth-card">
+      <h1>Create Account</h1>
+      <p>Please fill in your details to register.</p>
+
+      <form id="registerForm" autocomplete="off">
+        <input type="text" id="regFirstName" placeholder="First name" required>
+        <input type="text" id="regLastName" placeholder="Last name" required>
+        <input type="email" id="regEmail" placeholder="Email" required>
+        <input type="text" id="regPhone" placeholder="Phone (+254, +255, +267)" required>
+        <input type="password" id="regPassword" placeholder="Password" required>
+        <input type="password" id="regConfirmPassword" placeholder="Confirm Password" required>
+        <button type="submit">Register</button>
+      </form>
+
+      <p style="margin-top:12px; text-align:left;">
+        Already have account? <a href="login.html" style="color:var(--green); text-decoration:underline;">Login</a>
+      </p>
+
+      <!-- small back button only covering the word "Back" -->
+      <button class="backBtn" style="width:90px;padding:8px 10px;font-size:0.95rem;margin-top:12px" onclick="location.href='index.html'">Back</button>
+    </div>
+  </main>
+
+  <footer>© 2025 SEC ODDS</footer>
+</body>
+</html>

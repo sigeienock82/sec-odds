@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Account - SEC ODDS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/global.js"></script>
+  <script defer src="js/myaccount.js"></script>
+</head>
+<body class="secondary">
+
+  <header class="header">
+    <div class="logo">SEC ODDS</div>
+    <div class="header-right">
+      <button class="menu-toggle" onclick="openMenu()">☰</button>
+    </div>
+  </header>
+
+  <div class="side-menu" id="sideMenu">
+    <button class="close-menu" onclick="closeMenu()">✕</button>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="deposit.html">Deposit</a></li>
+      <li><a href="notifications.html">Notifications</a></li>
+      <li><button onclick="toggleTheme()">🌓 Change Theme</button></li>
+    </ul>
+  </div>
+
+  <main class="page-wrapper" style="padding-top:100px">
+    <div class="section-card">
+      <h1>Account</h1>
+
+      <div class="post-card">
+        <h2>Profile</h2>
+        <p><strong>Name:</strong> <span id="accName">—</span></p>
+        <p><strong>Email:</strong> <span id="accEmail">—</span></p>
+        <p><strong>Phone:</strong> <span id="accPhone">—</span></p>
+      </div>
+
+      <div class="post-card" style="margin-top:12px">
+        <h2>Wallet</h2>
+        <p><strong>Balance:</strong> <span id="accBalance">KES 0</span></p>
+        <div style="margin-top:12px">
+          <button class="dashboard-btn" onclick="location.href='deposit.html'">Deposit Money</button>
+          <button class="small-btn" onclick="location.href='changepassword.html'" style="margin-left:8px">Change Password</button>
+        </div>
+      </div>
+
+      <div class="post-card" style="margin-top:12px">
+        <h2>Premium</h2>
+        <p><strong>Status:</strong> <span id="accPremium">Free</span></p>
+        <p><strong>Expiry:</strong> <span id="accExpiry">None</span></p>
+      </div>
+
+      <div class="post-card" style="margin-top:12px">
+        <h2>Messages</h2>
+        <p>View replies from admin and system notifications.</p>
+        <button class="big-btn" onclick="location.href='notifications.html'">View Notifications</button>
+      </div>
+    </div>
+
+    <button class="backBtn" style="width:90px;padding:8px 10px;font-size:0.95rem;position:fixed;bottom:90px;left:10px" onclick="location.href='dashboard.html'">Back</button>
+  </main>
+
+  <footer>© 2025 SEC ODDS</footer>
+</body>
+</html>

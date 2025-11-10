@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — Pending Deposits</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/global.js"></script>
+  <script defer src="js/admin_deposits.js"></script>
+</head>
+<body class="secondary">
+
+  <header class="header">
+    <div class="logo">SEC ODDS - Admin</div>
+    <div class="header-right">
+      <button class="menu-toggle" onclick="openMenu()">☰</button>
+    </div>
+  </header>
+
+  <div class="side-menu" id="sideMenu">
+    <button class="close-menu" onclick="closeMenu()">✕</button>
+    <ul>
+      <li><a href="admin.html">Dashboard</a></li>
+      <li><a href="admin_post.html">Post Odds</a></li>
+      <li><a href="admin_messages.html">User Messages</a></li>
+      <li><a href="admin_deposits.html">Pending Deposits</a></li>
+      <li><a href="admin_users.html">Registered Users</a></li>
+      <li><button onclick="toggleTheme()">🌓 Change Theme</button></li>
+    </ul>
+  </div>
+
+  <main class="page-wrapper" style="padding-top:90px">
+    <div class="section-card">
+      <h1>Pending Deposits</h1>
+      <p>Approve or reject simulated M-Pesa deposits submitted by users.</p>
+
+      <div id="depositsContainer" class="post-card" style="padding:12px;max-height:60vh;overflow:auto">
+        <!-- Filled by JS -->
+      </div>
+
+      <div style="margin-top:12px; display:flex; gap:8px; align-items:center;">
+        <button class="header-btn" id="refreshBtn">Refresh</button>
+        <button class="backBtn" style="width:90px;padding:8px 10px;font-size:0.95rem" onclick="location.href='admin.html'">Back</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2025 SEC ODDS Admin</footer>
+</body>
+</html>

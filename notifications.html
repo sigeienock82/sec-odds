@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Notifications - SEC ODDS</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/global.js"></script>
+  <script defer src="js/notifications_user.js"></script>
+</head>
+<body class="secondary">
+  <header class="header"><div class="logo">SEC ODDS</div><div class="header-right"><button class="menu-toggle" onclick="openMenu()">☰</button></div></header>
+
+  <div class="side-menu" id="sideMenu">
+    <button class="close-menu" onclick="closeMenu()">✕</button>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="myaccount.html">My Account</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><button onclick="toggleTheme()">🌓 Change Theme</button></li>
+    </ul>
+  </div>
+
+  <main class="page-wrapper" style="padding-top:110px">
+    <div class="section-card">
+      <h1>Notifications & Messages</h1>
+      <div id="userNotifContainer"></div>
+      <button class="backBtn" style="width:90px;padding:8px 10px;font-size:0.95rem;margin-top:12px" onclick="location.href='dashboard.html'">Back</button>
+    </div>
+  </main>
+
+  <footer>© 2025 SEC ODDS</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Payment — SEC ODDS</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script defer src="js/payment.js"></script>
+</head>
+<body class="secondary">
+
+<header class="header">
+  <div class="logo">PAYMENT</div>
+  <div class="header-right">
+    <button class="menu-toggle" onclick="openMenu()">☰</button>
+  </div>
+</header>
+
+<nav id="sideMenu" class="side-menu" aria-hidden="true">
+  <button class="close-menu" onclick="closeMenu()">✕</button>
+</nav>
+
+<main class="page-container">
+  <section class="section-card" style="text-align:center">
+    <h1>Make Payment</h1>
+    <p id="paymentNote">You are about to pay: <strong id="payAmount">--</strong></p>
+
+    <label style="display:block;margin-bottom:8px">Enter phone number (with country code)</label>
+    <input id="payPhone" placeholder="+2547XXXXXXXX / +2557XXXXXXXX / +2677XXXXXXXX" style="text-align:left" />
+
+    <label style="display:block;margin-top:12px">Enter M-Pesa PIN</label>
+    <input id="mpesaPin" placeholder="MPESA PIN" type="password" style="text-align:left" />
+
+    <button class="header-btn" id="confirmPaymentBtn" style="margin-top:12px">Confirm Payment</button>
+
+    <div style="margin-top:12px;color:var(--text)">
+      Payment will be reflected on number: <strong>+254790250750</strong> (mock).
+    </div>
+
+    <div style="text-align:left;margin-top:14px">
+      <button class="backBtn" onclick="location.href='packages.html'">← Back</button>
+    </div>
+  </section>
+</main>
+
+<footer>© 2025 SEC ODDS</footer>
+</body>
+</html>

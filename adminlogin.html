@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Login - Sec Odds</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="secondary">
+  <div class="page-wrapper">
+    <div class="auth-card">
+      <h1>Admin Login</h1>
+      <input type="email" id="adminEmail" placeholder="Email">
+      <input type="password" id="adminPassword" placeholder="Password">
+      <button class="header-btn" onclick="adminLogin()">Login</button>
+      <button class="backBtn" style="width:110px;margin-top:10px" onclick="location.href='index.html'">Back</button>
+    </div>
+  </div>
+
+  <script>
+    function adminLogin() {
+      const email = document.getElementById('adminEmail').value.trim();
+      const pass = document.getElementById('adminPassword').value.trim();
+      if (email === 'sigeienock83@gmail.com' && pass === 'Sigei365') {
+        localStorage.setItem('adminLoggedIn', 'true');
+        window.location.href = 'admin.html';
+      } else alert('Invalid admin credentials');
+    }
+  </script>
+</body>
+</html>

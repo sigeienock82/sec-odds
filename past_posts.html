@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Past Posts</title>
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/theme.js"></script>
+<script defer src="js/past_posts.js"></script>
+</head>
+<body class="secondary">
+
+<header class="header">
+  <div class="logo">SEC ODDS</div>
+</header>
+
+<main class="page-wrapper" style="padding-top:90px">
+  <div class="section-card">
+    <h1>Past Posts</h1>
+
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">
+      <button class="header-btn" id="filterAll">All</button>
+      <button class="header-btn" id="filterFree">Free</button>
+      <button class="header-btn" id="filterPremium">Premium</button>
+      <button class="header-btn" id="filter1">1-day</button>
+      <button class="header-btn" id="filter3">3-day</button>
+      <button class="header-btn" id="filter7">7-day</button>
+      <button class="header-btn" id="filter30">30-day</button>
+    </div>
+
+    <div id="gallery" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px"></div>
+
+    <button class="backBtn" onclick="location.href='dashboard.html'">Back</button>
+  </div>
+</main>
+
+<footer>© 2025 SEC ODDS</footer>
+</body>
+</html>

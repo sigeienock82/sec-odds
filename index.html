@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sec Odds - Home</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/global.js"></script>
+</head>
+
+<body class="home">
+
+  <!-- ✅ GLOBAL HEADER -->
+  <header class="header">
+    <div class="logo">SEC ODDS</div>
+    <div class="header-right">
+      <button class="header-btn" onclick="location.href='register.html'">Register</button>
+      <button class="header-btn" onclick="location.href='login.html'">Login</button>
+      <button class="menu-toggle" onclick="openMenu()">☰</button>
+    </div>
+  </header>
+
+  <!-- ✅ SIDE MENU -->
+  <div class="side-menu" id="sideMenu">
+    <button class="close-menu" onclick="closeMenu()">✕</button>
+    <ul>
+      <li><a href="about.html">About</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="admin.html">Admin</a></li>
+      <li class="theme-toggle" onclick="toggleTheme()">🌓 Change Theme</li>
+    </ul>
+  </div>
+
+  <!-- ✅ MAIN CONTENT -->
+  <div class="center-wrap fade-in">
+    <div class="home-card">
+      <h1>Welcome to SEC ODDS</h1>
+
+      <p>
+        Professional football predictions, daily free odds, and premium VIP packages.
+        Fast, secure and designed for both phone and desktop users.
+      </p>
+
+      <button class="big-btn" onclick="location.href='register.html'">Create Account</button>
+
+      <button class="big-btn" style="margin-top:12px;background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.08)"
+              onclick="location.href='features.html'">
+        View Features
+      </button>
+    </div>
+  </div>
+
+  <!-- ✅ GLOBAL FOOTER -->
+  <footer>© 2025 SEC ODDS</footer>
+
+</body>
+</html>

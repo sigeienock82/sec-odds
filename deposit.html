@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Deposit - SEC ODDS</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/global.js"></script>
+  <script defer src="js/deposit.js"></script>
+</head>
+<body class="secondary">
+
+  <header class="header">
+    <div class="logo">SEC ODDS</div>
+    <div class="header-right">
+      <button class="menu-toggle" onclick="openMenu()">☰</button>
+    </div>
+  </header>
+
+  <div class="side-menu" id="sideMenu">
+    <button class="close-menu" onclick="closeMenu()">✕</button>
+    <ul>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="myaccount.html">My Account</a></li>
+      <li><button onclick="toggleTheme()">🌓 Change Theme</button></li>
+    </ul>
+  </div>
+
+  <main class="page-wrapper" style="padding-top:100px">
+    <div class="deposit-wrapper">
+      <h1>Deposit Money (Simulated M-Pesa)</h1>
+      <p>Send money to <strong>+254790250750</strong>, then simulate the STK push here.</p>
+
+      <form id="depositForm" class="deposit-form" autocomplete="off">
+        <label>Phone (with country code)</label>
+        <input id="depPhone" placeholder="+2547XXXXXXXX" required>
+
+        <label>Amount (KES)</label>
+        <input id="depAmount" type="number" min="1" placeholder="e.g. 400" required>
+
+        <label>Apply To (optional)</label>
+        <select id="depPackage">
+          <option value="">Add to Wallet</option>
+          <option value="1">1 Day VIP — KES 400</option>
+          <option value="3">3 Days VIP — KES 1350</option>
+          <option value="7">7 Days VIP — KES 2000</option>
+          <option value="30">30 Days VIP — KES 1000</option>
+        </select>
+
+        <button type="submit">Simulate M-Pesa Prompt</button>
+      </form>
+
+      <button class="backBtn" style="width:90px;padding:8px 10px;font-size:0.95rem;margin-top:12px" onclick="location.href='myaccount.html'">Back</button>
+    </div>
+  </main>
+
+  <footer>© 2025 SEC ODDS</footer>
+</body>
+</html>
